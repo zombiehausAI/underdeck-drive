@@ -1,0 +1,14 @@
+{
+  "name": "Driving dashboard",
+  "api": 1,
+  "backend": "backend.py",
+  "widgets": ["media"],
+  "settings": [
+    {"key": "port", "label": "UDP port", "hint": "9999"},
+    {"key": "address", "label": "Listen on", "hint": "empty for this computer, 0.0.0.0 for a console"}
+  ],
+  "pages": [
+    {"id": "cluster", "name": "Cluster", "file": "Cluster.qml"},
+    {"id": "race", "name": "Race", "file": "Race.qml"}
+  ]
+}
